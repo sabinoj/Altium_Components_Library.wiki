@@ -1,0 +1,5 @@
+# Altium Standard Libraries (legacy):
+A fresh installation of Altium does not include all libraries that Altium offers. These can be found at Altium's [Download Libraries](http://techdocs.altium.com/display/ADOH/Download+Libraries) page. Go to this page and select "Download all libraries" this will download a zip file that you will need to unpack into the libraries directory located in the "Installing the Component Library" section of this wiki.
+
+# Altium Unified Components:
+The previous section explains how to get the legacy libraries from 2010 which covers a majority of what are commonly used. For more up-to-date libraries go to the [Altium Unified Components](https://designcontent.live.altium.com/#UnifiedComponents) but be aware a large majority of these are just legacy libraries that have not been updated since 2010 anyways. But that does not mean there may not have been a few minor updates applied. 
